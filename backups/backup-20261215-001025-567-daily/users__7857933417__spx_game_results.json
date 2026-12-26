@@ -1,0 +1,19 @@
+{
+ "480766652": [
+  {
+   "date": "2026-12-13 11:06:49",
+   "gameId": 542517,
+   "days": 30,
+   "initialAssets": 500000,
+   "finalAssets": 758430.22,
+   "profit": 258430.22,
+   "totalScore": 100.0,
+   "returnScore": 70.0,
+   "diversityScore": 30.0,
+   "grade": "SS",
+   "rank": 1,
+   "startCount": 1,
+   "clearCount": 1
+  }
+ ]
+}

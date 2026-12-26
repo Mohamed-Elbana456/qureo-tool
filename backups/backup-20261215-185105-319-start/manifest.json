@@ -1,0 +1,12 @@
+{
+ "created": 1797353465.4533815,
+ "files": [
+  "bot_state.json",
+  "bot_settings.json",
+  "bot_allow.json",
+  "problems.json",
+  "users__7857933417__qureo_answers.json",
+  "users__7857933417__spx_game_results.json"
+ ],
+ "data_root": "/data/data/com.termux/files/home/tool"
+}

@@ -1,0 +1,6 @@
+{
+ "max_running": 4,
+ "paused": false,
+ "chapter_attempts": 7,
+ "question_retries": 5
+}

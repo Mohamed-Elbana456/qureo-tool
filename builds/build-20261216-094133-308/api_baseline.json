@@ -1,0 +1,17 @@
+{
+ "GET /api/study/students/me": {
+  "first_ok": 1797147226.0318532
+ },
+ "GET /api/study/courses/python_short_ar": {
+  "first_ok": 1797147226.3971522
+ },
+ "GET /api/study/sections/{id}": {
+  "first_ok": 1797147227.3893075
+ },
+ "GET /api/study/students/sections/{id}/chapters": {
+  "first_ok": 1797147227.8388762
+ },
+ "GET /api/study/courses/javascript_ar": {
+  "first_ok": 1797147229.0398967
+ }
+}
